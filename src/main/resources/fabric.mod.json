@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "esptest",
+  "version": "${version}",
+  "name": "ESP Test",
+  "description": "Client-side ESP for testing server-side anti-ESP.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.antiesptest.EspMod"] },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
